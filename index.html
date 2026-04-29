@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cde55c61ace2a4422ca975f7be40a3fd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+     bottom: 30px; left: 30px; width: 200px; height: 100px; 
+     background-color: white; border:2px solid grey; z-index:9999; font-size:14px;
+     padding: 10px;">
+<b>Legend</b><br>
+<div style="margin-top: 5px;">
+  <div style="display: inline-block; width: 12px; height: 12px; background-color: #f47b20; border-radius: 50%; margin-right: 5px;"></div>
+  IHSA Championship
+</div>
+<div style="margin-top: 5px;">
+  <div style="display: inline-block; width: 12px; height: 12px; background-color: #f47b20; color: white; text-align: center; font-weight: bold;">W</div>
+  Wally's Store
+</div>
+</div>
+    
+            <div class="folium-map" id="map_cde55c61ace2a4422ca975f7be40a3fd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cde55c61ace2a4422ca975f7be40a3fd = L.map(
+                "map_cde55c61ace2a4422ca975f7be40a3fd",
+                {
+                    center: [40.0, -89.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9cfaf723a695d277c6b4850c0a9a12b8 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9cfaf723a695d277c6b4850c0a9a12b8.addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            var circle_marker_f072cd5d29809a0da70630b629978eb2 = L.circleMarker(
+                [40.4445572, -89.003246],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_f072cd5d29809a0da70630b629978eb2.bindTooltip(
+                `<div>
+                     Boys Golf
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_79a0c85a19e47d57a944fa605e8ad1f0 = L.circleMarker(
+                [39.8053779, -88.9661886],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_79a0c85a19e47d57a944fa605e8ad1f0.bindTooltip(
+                `<div>
+                     Girls Golf
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_74b4041613db83a54d0637fdc22e333a = L.circleMarker(
+                [42.1403899, -87.983853],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_74b4041613db83a54d0637fdc22e333a.bindTooltip(
+                `<div>
+                     Girls Tennis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cca251b0cc16e86437c44dd5cc29b340 = L.circleMarker(
+                [42.0531271, -88.1075777],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_cca251b0cc16e86437c44dd5cc29b340.bindTooltip(
+                `<div>
+                     Boys Soccer
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ffa0ad967129e3479db10835563a4864 = L.circleMarker(
+                [40.7923537, -89.579234],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_ffa0ad967129e3479db10835563a4864.bindTooltip(
+                `<div>
+                     Cross Country
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b0ae002824e881d792e129fb8d0d3cf2 = L.circleMarker(
+                [41.8125415, -87.970018],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_b0ae002824e881d792e129fb8d0d3cf2.bindTooltip(
+                `<div>
+                     Girls Swimming & Diving
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_079848d6a1e80521e64c1bdddea84f42 = L.circleMarker(
+                [40.5100204, -88.9973026],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_079848d6a1e80521e64c1bdddea84f42.bindTooltip(
+                `<div>
+                     Girls Volleyball- Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a4b062e27f8a87047c35dddf7920d44 = L.circleMarker(
+                [40.5123043, -88.995799],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_0a4b062e27f8a87047c35dddf7920d44.bindTooltip(
+                `<div>
+                     Boys Football - Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_29998a2b4b06f022747700c88728d2f7 = L.circleMarker(
+                [40.4780016, -88.9965682],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_29998a2b4b06f022747700c88728d2f7.bindTooltip(
+                `<div>
+                     Competitive Dance
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_cc6466b15f5d1ccf1e29de56c5ea76e0 = L.circleMarker(
+                [38.5846212, -89.9654579],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_cc6466b15f5d1ccf1e29de56c5ea76e0.bindTooltip(
+                `<div>
+                     Boys Bowling
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8fe8be2918296d8d60afcc4373b5cc1 = L.circleMarker(
+                [40.4780016, -88.9965682],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_d8fe8be2918296d8d60afcc4373b5cc1.bindTooltip(
+                `<div>
+                     Competitive Cheerleading
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_055d0818e84aacf54b398aa13116a74c = L.circleMarker(
+                [40.6922906, -89.5941794],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_055d0818e84aacf54b398aa13116a74c.bindTooltip(
+                `<div>
+                     Chess
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8c8e4d96d0be8fc262ee0bb125c9afb7 = L.circleMarker(
+                [40.096253, -88.2359041],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_8c8e4d96d0be8fc262ee0bb125c9afb7.bindTooltip(
+                `<div>
+                     Boys Wrestling - Individual
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e799488de328a726c84f6b41bbb3114 = L.circleMarker(
+                [42.2494422, -88.9758202],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_2e799488de328a726c84f6b41bbb3114.bindTooltip(
+                `<div>
+                     Girls Bowling - Rockford
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5cc894dc55f5fd8b22705e1d972629bf = L.circleMarker(
+                [40.6922906, -89.5941794],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_5cc894dc55f5fd8b22705e1d972629bf.bindTooltip(
+                `<div>
+                     Speech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6c75c8f6c454abb165da8e0c30bfc97 = L.circleMarker(
+                [42.1316083, -88.0204103],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_e6c75c8f6c454abb165da8e0c30bfc97.bindTooltip(
+                `<div>
+                     Girls Gymnastics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9492fc0635d21c78da8710ab40017440 = L.circleMarker(
+                [40.4780016, -88.9965682],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_9492fc0635d21c78da8710ab40017440.bindTooltip(
+                `<div>
+                     Boys Wrestling - Team
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_17b88fdd732cb82f392ee80eced1f428 = L.circleMarker(
+                [40.4780016, -88.9965682],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_17b88fdd732cb82f392ee80eced1f428.bindTooltip(
+                `<div>
+                     Girls Wrestling
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9ec08b1c852e66cdd16240c06779a1d8 = L.circleMarker(
+                [41.8125415, -87.970018],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_9ec08b1c852e66cdd16240c06779a1d8.bindTooltip(
+                `<div>
+                     Boys Swimming & Diving
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1edbd57e7712b98d881427c61be4fb0 = L.circleMarker(
+                [40.5100204, -88.9973026],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_d1edbd57e7712b98d881427c61be4fb0.bindTooltip(
+                `<div>
+                     Girls Basketball - Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bef43f880ce9084c02ec8d3067074dea = L.circleMarker(
+                [40.096253, -88.2359041],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_bef43f880ce9084c02ec8d3067074dea.bindTooltip(
+                `<div>
+                     Boys Basketball - Final
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9216e53560085f5c087e114e29bfead9 = L.circleMarker(
+                [40.5344157, -89.0121075],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_9216e53560085f5c087e114e29bfead9.bindTooltip(
+                `<div>
+                     Scholastic Bowl
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_81943a00bf85bff424fa50454ed3d47c = L.circleMarker(
+                [41.8028293, -89.6930786],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_81943a00bf85bff424fa50454ed3d47c.bindTooltip(
+                `<div>
+                     Drama
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a46dd7134a420064ef2bf8ffccd6e590 = L.circleMarker(
+                [40.5344157, -89.0121075],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_a46dd7134a420064ef2bf8ffccd6e590.bindTooltip(
+                `<div>
+                     Journalism
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d3bc03d2ca64776e524610194cf39b51 = L.circleMarker(
+                [41.7127304, -87.7005394],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_d3bc03d2ca64776e524610194cf39b51.bindTooltip(
+                `<div>
+                     Esports
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6518b859f884ed97f48be4f90755892e = L.circleMarker(
+                [41.9559881, -88.7638384],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_6518b859f884ed97f48be4f90755892e.bindTooltip(
+                `<div>
+                     Girls Badminton
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_80d4e88c84bf2fd6a8cba1a3ce493858 = L.circleMarker(
+                [39.4836472, -88.1751841],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_80d4e88c84bf2fd6a8cba1a3ce493858.bindTooltip(
+                `<div>
+                     Girls Track & Field - Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7b2fb3bc1a3849ffcea2cc61fa4e5efd = L.circleMarker(
+                [42.1991899, -87.9461949],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_7b2fb3bc1a3849ffcea2cc61fa4e5efd.bindTooltip(
+                `<div>
+                     Waterpolo - Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0d373d9e4c0db3090c5a73f226774dfb = L.circleMarker(
+                [39.4836472, -88.1751841],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_0d373d9e4c0db3090c5a73f226774dfb.bindTooltip(
+                `<div>
+                     Boys Track & Field - Finals
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4970ecf72e20a269db8ce0c0bc62270a = L.circleMarker(
+                [42.1316083, -88.0204103],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_4970ecf72e20a269db8ce0c0bc62270a.bindTooltip(
+                `<div>
+                     Boys Tennis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_358e1728d380c299cba061ec95145022 = L.circleMarker(
+                [41.7879546, -87.9321015],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_358e1728d380c299cba061ec95145022.bindTooltip(
+                `<div>
+                     Lacrosse
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3ad47e734b1710c718e90eff11426703 = L.circleMarker(
+                [41.7757515, -88.1428168],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_3ad47e734b1710c718e90eff11426703.bindTooltip(
+                `<div>
+                     Girls Soccer
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c45e08f9cf641345bcf2d0ff070c0d6b = L.circleMarker(
+                [42.0531271, -88.1075777],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_c45e08f9cf641345bcf2d0ff070c0d6b.bindTooltip(
+                `<div>
+                     Boys Volleyball
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4314be84d493bbfaee68120585aec464 = L.circleMarker(
+                [38.6250231, -89.3626604],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_4314be84d493bbfaee68120585aec464.bindTooltip(
+                `<div>
+                     Bass Fishing
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_50c1ea005b9f1437e08184f653336a28 = L.circleMarker(
+                [40.7817525, -89.679202],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_50c1ea005b9f1437e08184f653336a28.bindTooltip(
+                `<div>
+                     Softball 1A & 2A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_13397cbcf5b5955e249f33f39e86e4e6 = L.circleMarker(
+                [40.6875861, -89.5977893],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_13397cbcf5b5955e249f33f39e86e4e6.bindTooltip(
+                `<div>
+                     Baseball 1A & 2A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_25c853c960a9bb1b540a8a1cfc0e7596 = L.circleMarker(
+                [40.7817525, -89.679202],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_25c853c960a9bb1b540a8a1cfc0e7596.bindTooltip(
+                `<div>
+                     Softball 3A & 4A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_237f87a4cb7b9729f2ca802d817efbf9 = L.circleMarker(
+                [41.5259186, -88.0777134],
+                {"bubblingMouseEvents": true, "color": "#f47b20", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f47b20", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            circle_marker_237f87a4cb7b9729f2ca802d817efbf9.bindTooltip(
+                `<div>
+                     Baseball 3A & 4A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b6a84465b1b695bb157d6ad6291963f6 = L.marker(
+                [40.8677, -88.6298],
+                {
+}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            var div_icon_2c495f22cf142a68238b83c222f77142 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 18pt; color: white; background-color: #f47b20; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 30px;\"\u003eW\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+            marker_b6a84465b1b695bb157d6ad6291963f6.setIcon(div_icon_2c495f22cf142a68238b83c222f77142);
+        
+    
+            marker_b6a84465b1b695bb157d6ad6291963f6.bindTooltip(
+                `<div>
+                     1 Holiday Road
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b6a84465b1b695bb157d6ad6291963f6.setIcon(div_icon_2c495f22cf142a68238b83c222f77142);
+            
+    
+            var marker_f0609db00aca0d0f1fc42de26b75f111 = L.marker(
+                [38.537, -90.4555],
+                {
+}
+            ).addTo(map_cde55c61ace2a4422ca975f7be40a3fd);
+        
+    
+            var div_icon_bcf324fa6ecd47759b5a612e92bb8650 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size: 18pt; color: white; background-color: #f47b20; border-radius: 50%; width: 30px; height: 30px; text-align: center; line-height: 30px;\"\u003eW\u003c/div\u003e",
+  "iconSize": [30, 30],
+  "iconAnchor": [15, 15],
+  "className": "empty",
+});
+            marker_f0609db00aca0d0f1fc42de26b75f111.setIcon(div_icon_bcf324fa6ecd47759b5a612e92bb8650);
+        
+    
+            marker_f0609db00aca0d0f1fc42de26b75f111.bindTooltip(
+                `<div>
+                     950 Assembly Parkway
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0609db00aca0d0f1fc42de26b75f111.setIcon(div_icon_bcf324fa6ecd47759b5a612e92bb8650);
+            
+</script>
+</html>
